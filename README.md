@@ -1,6 +1,6 @@
 # Arthur WebSSH, SFTP & Mabar Terminal
 
-Browser-based Interactive SSH Terminal, SFTP File Manager, Advanced Realtime Resource Telemetry, and 1-Link Multiplayer (Mabar SSH) terminal powered by Node.js, `ssh2`, `ws`, and `xterm.js`.
+Browser-based Interactive SSH Terminal, SFTP File Manager, Realtime Resource Telemetry, and 1-Link Multiplayer (Mabar SSH) terminal powered by Node.js, `ssh2`, `ws`, and `xterm.js`.
 
 ## Features
 - **Interactive WebSSH**: Direct browser terminal (`xterm.js`) connected to the Main VPS (`root@arthurg.my.id`) or custom SSH servers.
