@@ -7,4 +7,4 @@ Browser-based Interactive SSH Terminal, SFTP File Manager, Realtime Resource Tel
 - **Auto-Save / Auto-Login (`localStorage`)**: Seamless authentication shared with `/admin` (`arthur_admin_session` & `arthur_admin_pin`).
 - **Session Management**: Create multiple SSH sessions/tabs and close/delete active sessions with confirmation.
 - **SFTP File Manager**: Browse directories, edit files inline, upload/download, `chmod`, `mkdir`, and delete files.
-- **Mabar SSH (1-Link Co-Pilot)**: Share a live terminal session via a single invite link with toggleable Co-Pilot (Read/Write) or Spectator (Read-Only) mode.
+- **Mabar SSH (1-Link Co-Pilot)**: Share a live interactive terminal session via a single invite link with toggleable Co-Pilot (Read/Write) or Spectator (Read-Only) mode.
