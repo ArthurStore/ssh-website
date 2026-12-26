@@ -1,4 +1,4 @@
-const CACHE_NAME = 'arthur-ssh-pwa-v1';
+const CACHE_NAME = 'arthur-ssh-pwa-v1'; // PWA asset cache
 const ASSETS = [
   '/ssh',
   '/ssh/icon.svg',
