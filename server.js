@@ -27,7 +27,7 @@ const upload = multer({
   limits: { fileSize: 100 * 1024 * 1024 }
 });
 
-// Strip /ssh prefix if Nginx passes full URI
+// Middleware: Strip /ssh prefix if Nginx passes full URI
 app.use((req, _res, next) => {
   if (req.url === '/ssh') {
     req.url = '/';
