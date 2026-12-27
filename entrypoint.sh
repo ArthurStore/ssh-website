@@ -14,7 +14,7 @@ if [ -f /app/keys/id_ed25519 ]; then
   chmod 600 /root/.ssh/id_ed25519
 fi
 
-# Start internal container sshd on custom port 2222
+# Initialize internal container sshd daemon on custom port 2222
 /usr/sbin/sshd -p 2222
 
 exec node /app/server.js
